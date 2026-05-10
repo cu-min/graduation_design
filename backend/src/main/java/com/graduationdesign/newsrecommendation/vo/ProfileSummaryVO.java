@@ -6,6 +6,8 @@ public class ProfileSummaryVO {
     private String username;
     private String nickname;
     private String email;
+    private String phone;
+    private String avatar;
     private String role;
     private Integer favoriteCount;
     private Integer likeCount;
@@ -42,6 +44,22 @@ public class ProfileSummaryVO {
 
     public void setEmail(String email) {
         this.email = email;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public String getAvatar() {
+        return avatar;
+    }
+
+    public void setAvatar(String avatar) {
+        this.avatar = avatar;
     }
 
     public String getRole() {
